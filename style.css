@@ -378,6 +378,8 @@ h2 b { font-weight: 800; color: var(--royal); }
 .v-aff { background: var(--royal) !important; color: white;}
 .v-cine { background: var(--royal-soft) !important; }
 .v-croc { background: #F9EFE1 !important; }
+.v-stade { background: var(--ink) !important; }
+.v-stade .thumb-img { object-fit: contain; object-position: center; }
 
 .v-data { background: var(--ink) !important; color: #fff; flex-direction: column; gap: .6rem; font-family: var(--f-mono); font-size: .8rem; letter-spacing: .08em; }
 .v-data i { font-size: 2.2rem; color: #8FA3FF; }
@@ -586,6 +588,7 @@ dialog.is-video .d-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem 2rem; }
 .m-stack { display: flex; flex-direction: column; gap: 20px; align-items: center; width: 100%; padding: 10px 0; }
 .d-media-pane:has(.m-stack) { align-items: flex-start; }
 .m-img-card { max-width: 90%; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+.m-caption { font-family: var(--f-mono); font-size: 0.78rem; color: var(--mute); text-align: center; max-width: 90%; line-height: 1.5; }
 
 /* ---- Logos du parcours ---- */
 .logo-uca { background-image: url('Logo/UCA.png'); }
