@@ -282,6 +282,23 @@
                 ['Contraintes', "Vidéo sous-titrée et accessible (contraste, taille des caractères, lisibilité), avec au moins deux tableaux de données présentés sous forme de graphiques animés."],
                 ['Logiciels utilisés', "After Effects, DaVinci Resolve"]
             ]
+        },
+
+        croc: {
+            t: "Croc'Green - Identité & App mobile",
+            m: ['Graphisme', 'Identité visuelle', 'Figma'],
+            imgHtml: '<div class="m-stack">' +
+                     '<img class="m-img-card" src="Projets/CrocGreen-cover.png" alt="Aperçu des écrans de l\'application mobile Croc\'Green">' +
+                     '<img class="m-img-card" src="Projets/CrocGreen-logo.png" alt="Déclinaisons du logo Croc\'Green">' +
+                     '<img class="m-img-card" src="Projets/CrocGreen-couleurs.png" alt="Palette de couleurs du guide de style Croc\'Green">' +
+                     '</div>',
+            d: [
+                ['Contexte', "Projet réalisé en deuxième année de BUT MMI à partir d'un brief : concevoir l'identité visuelle et la maquette d'application mobile de Croc'Green, une nouvelle chaîne de fast-food healthy souhaitant promouvoir une consommation saine avec une communication moderne et percutante."],
+                ['Travail réalisé', "Création du guide de style complet (déclinaisons du logo, palette de couleurs, hiérarchie typographique, boutons, formulaires et iconographie), puis maquettage sur Figma du parcours mobile : page d'accueil, consultation de la carte, fiches produits, espace compte client et commande à emporter."],
+                ["Ce que j'en retiens", "Ce projet m'a permis de construire une direction artistique cohérente de A à Z et de la décliner sur de nombreux écrans tout en gardant une lecture claire. J'ai également défendu mes choix graphiques, colorimétriques et typographiques lors d'une présentation orale."],
+                ['Contraintes techniques', "Utilisation des auto-layouts sur Figma pour structurer chaque écran mobile, élaboration d'un guide de style complet et création d'une iconographie dédiée."],
+                ['Logiciel utilisé', "Figma"]
+            ]
         }
 
     };
