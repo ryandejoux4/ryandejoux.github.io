@@ -355,7 +355,7 @@ h2 b { font-weight: 800; color: var(--royal); }
 
 
 /* Projets */
-.grid-3 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 1.5rem; text-align: left; font: inherit; color: inherit; cursor: pointer; transition: transform 0.2s; position: relative; }
 .card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
 .card .media { aspect-ratio: 16 / 9; height: auto; background: var(--bg); border-radius: 8px; margin-bottom: 1.5rem; position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center;}
@@ -377,6 +377,7 @@ h2 b { font-weight: 800; color: var(--royal); }
 
 .v-aff { background: var(--royal) !important; color: white;}
 .v-cine { background: var(--royal-soft) !important; }
+.v-croc { background: #F9EFE1 !important; }
 
 .v-data { background: var(--ink) !important; color: #fff; flex-direction: column; gap: .6rem; font-family: var(--f-mono); font-size: .8rem; letter-spacing: .08em; }
 .v-data i { font-size: 2.2rem; color: #8FA3FF; }
@@ -583,6 +584,7 @@ dialog.is-video .d-grid { grid-template-columns: 1fr 1fr; gap: 1.2rem 2rem; }
 /* ---- Images des modales ---- */
 .m-img { display: block; max-width: 100%; height: auto; max-height: 70vh; max-height: 70dvh; object-fit: contain; margin: auto; }
 .m-stack { display: flex; flex-direction: column; gap: 20px; align-items: center; width: 100%; padding: 10px 0; }
+.d-media-pane:has(.m-stack) { align-items: flex-start; }
 .m-img-card { max-width: 90%; height: auto; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
 
 /* ---- Logos du parcours ---- */
