@@ -306,7 +306,7 @@
             m: ['Vidéo', 'Tournage', 'Montage', 'DaVinci Resolve'],
             imgHtml: '<div class="m-stack">' +
                      '<img class="m-img" src="Projets/Stade-cover.jpg" alt="Écran titre de la vidéo Jette-toi à l\'eau pour le Stade aquatique Léon Marchand">' +
-                     '<p class="m-caption"><i class="fa-solid fa-lock" aria-hidden="true"></i> Vidéo non diffusée en ligne par respect du droit à l\'image — présentation disponible en entretien.</p>' +
+                     '<p class="m-caption"><i class="fa-solid fa-lock" aria-hidden="true"></i> Vidéo non diffusée en ligne par respect du droit à l\'image.</p>' +
                      '</div>',
             d: [
                 ['Contexte', "Commande réelle réalisée en deuxième année de BUT MMI (SAÉ 302 « Jette-toi à l'eau », en équipe de 3) pour Vichy Communauté et le Stade aquatique Léon Marchand, afin de promouvoir les cours collectifs (aquabike, aquagym…) et rajeunir leur image auprès des 18-35 ans."],
