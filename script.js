@@ -310,9 +310,9 @@
                      '</div>',
             d: [
                 ['Contexte', "Commande réelle réalisée en deuxième année de BUT MMI (SAÉ 302 « Jette-toi à l'eau », en équipe de 3) pour Vichy Communauté et le Stade aquatique Léon Marchand, afin de promouvoir les cours collectifs (aquabike, aquagym…) et rajeunir leur image auprès des 18-35 ans."],
-                ['Travail réalisé', "Prise en charge de la production vidéo : installation de l'appareil photo et cadrage au bord du bassin, tournage des séquences et interviews, puis montage complet sur DaVinci Resolve (sélection des plans, rythme, sous-titrage et habillage)."],
+                ['Travail réalisé', "Prise en charge de la production vidéo : installation de l'appareil photo et cadrage, tournage des séquences et interviews, puis montage complet sur DaVinci Resolve (sélection des plans, rythme, sous-titrage et habillage)."],
                 ["Ce que j'en retiens", "Travailler pour un commanditaire public réel m'a appris à composer avec les contraintes d'un tournage sur le terrain, à respecter une ligne éditoriale précise (ton chaleureux, sans anglicismes) et à appliquer strictement les règles liées au droit à l'image."],
-                ['Contraintes', "Formats courts verticaux pensés pour les réseaux sociaux (60 secondes max), respect de la charte Vichy Sports et du droit à l'image en milieu aquatique."],
+                ['Contraintes', "Formats courts verticaux pensés pour les réseaux sociaux (60 secondes envriron), respect de la charte Vichy Sports et du droit à l'image en milieu aquatique."],
                 ['Logiciel utilisé', "DaVinci Resolve"]
             ]
         }
