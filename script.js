@@ -299,6 +299,22 @@
                 ['Contraintes techniques', "Utilisation des auto-layouts sur Figma pour structurer chaque écran mobile, élaboration d'un guide de style complet et création d'une iconographie dédiée."],
                 ['Logiciel utilisé', "Figma"]
             ]
+        },
+
+        stade: {
+            t: "Stade aquatique Léon Marchand - Campagne vidéo",
+            m: ['Vidéo', 'Tournage', 'Montage', 'DaVinci Resolve'],
+            imgHtml: '<div class="m-stack">' +
+                     '<img class="m-img" src="Projets/Stade-cover.jpg" alt="Écran titre de la vidéo Jette-toi à l\'eau pour le Stade aquatique Léon Marchand">' +
+                     '<p class="m-caption"><i class="fa-solid fa-lock" aria-hidden="true"></i> Vidéo non diffusée en ligne par respect du droit à l\'image — présentation disponible en entretien.</p>' +
+                     '</div>',
+            d: [
+                ['Contexte', "Commande réelle réalisée en deuxième année de BUT MMI (SAÉ 302 « Jette-toi à l'eau », en équipe de 3) pour Vichy Communauté et le Stade aquatique Léon Marchand, afin de promouvoir les cours collectifs (aquabike, aquagym…) et rajeunir leur image auprès des 18-35 ans."],
+                ['Travail réalisé', "Prise en charge de la production vidéo : installation de l'appareil photo et cadrage au bord du bassin, tournage des séquences et interviews, puis montage complet sur DaVinci Resolve (sélection des plans, rythme, sous-titrage et habillage)."],
+                ["Ce que j'en retiens", "Travailler pour un commanditaire public réel m'a appris à composer avec les contraintes d'un tournage sur le terrain, à respecter une ligne éditoriale précise (ton chaleureux, sans anglicismes) et à appliquer strictement les règles liées au droit à l'image."],
+                ['Contraintes', "Formats courts verticaux pensés pour les réseaux sociaux (60 secondes max), respect de la charte Vichy Sports et du droit à l'image en milieu aquatique."],
+                ['Logiciel utilisé', "DaVinci Resolve"]
+            ]
         }
 
     };
